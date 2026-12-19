@@ -1,0 +1,10 @@
+# 编辑器和操作系统临时文件
+~$*
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地导出和 Minecraft 存档
+/exports/
+/local/
